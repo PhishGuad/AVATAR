@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="Avatar.jpg" type="imag/jpg" >
+    <title>Avatar</title>
+    <style>
+     @import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Creepster&family=Kalam:wght@300;400;700&display=swap');
+
+     *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Kalam', cursive;}
+
+        
+        body{
+
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+        
+            background-image:
+                linear-gradient(to right,#01022daf,#000000af),
+                url('Avatar.jpg');
+        
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+            
+
+
+        .container{
+            width:100%;
+            height:100vh ;
+            display: block;
+            min-height: 100vh;
+            justify-content: center;
+            align-items: flex-start;
+            background: linear-gradient(to right,#01024394,#1e1e1e80);
+
+        }
+
+        .container:hover{
+            background: linear-gradient(to right,#01022daf,transparent);
+        }
+
+        header{
+            width: 100%;
+            display: flex;
+            padding: 10px 0;
+            align-items: center;
+            justify-content: space-between;
+        }
+         
+        a{
+            color: #fff;
+            font-size: 24px;
+            font-weight: 500;
+            text-decoration: none;
+        }
+        .logo{
+            font-size: 30px;
+            font-weight: 700;
+            margin-left: 30px;
+            text-transform: uppercase;
+        }
+        ul{
+            width: 40%;
+            display: flex;
+            list-style: none;
+            margin-right: 50px;
+            justify-content:space-between;
+        }
+
+            ul  a{
+                font-size: 22px;
+                font-weight: 370;
+                color: #fff;
+                transition: .3s;
+                border-bottom: 2px solid transparent;
+            }
+            ul  a:hover{
+               font-size: 26px;
+                font-weight: 400;
+                transition: .3s;
+                border-bottom: 2px solid #fff;
+            }
+        .content{
+            width: 50%;
+            color: #fff;
+            padding: 30px;
+            margin-top: 50px;
+            max-width: 800px;
+            min-width: 300px;
+           margin: 70px 30px 0;
+                }
+
+        .content h2{
+            text-transform: uppercase;
+           font-size: clamp(30px, 6vw, 130px);
+        }
+
+       .content p{
+        width: 400px;
+        padding: 20px 0;
+        letter-spacing: 1px;
+        font-size: clamp(13px, 1.6vw, 27px);
+        }
+     .content button{
+         font-size: 24px;
+         color: #fff;
+         transition: .3s;
+         cursor: pointer;
+         padding: 10px 20px;
+        border-radius: 16px;
+            background: transparent;
+            border: 2px solid #fff;
+        }
+        .content button:hover{
+            background: #fff;
+            color: #000;
+            transition: .3s;
+        }
+        
+
+        /* TV & Large Screens */
+@media (min-width: 1600px){
+
+    .logo{
+        font-size: 50px;
+    }
+
+    ul a{
+        font-size: 30px;
+    }
+
+    .content{
+        max-width: 1000px;
+        margin-top: 120px;
+    }
+
+    .content h2{
+        font-size: 150px;
+    }
+
+    .content p{
+        width: 800px;
+        font-size: 32px;
+        line-height: 1.8;
+    }
+
+    .content button{
+        font-size: 32px;
+        padding: 15px 35px;
+    }
+}
+
+        /* Tablet */
+@media (max-width: 992px) {
+
+    ul{
+        width: 55%;
+    }
+
+    .content{
+        width: 80%;
+        margin-right: 0;
+        margin-top: 50px;
+    }
+
+    .content h2{
+        font-size: 70px;
+    }
+
+    .content p{
+        width: 100%;
+        font-size: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    header{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo{
+        margin-left: 0;
+    }
+
+    ul{
+        width: 100%;
+        padding: 0 15px;
+        margin-right: 0;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    ul a{
+        font-size: 18px;
+    }
+
+    ul a:hover{
+        font-size: 20px;
+    }
+
+    .content{
+        width: 100%;
+        margin-top: 40px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .content h2{
+        font-size: 50px;
+    }
+
+    .content p{
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .content button{
+        font-size: 18px;
+        padding: 8px 16px;
+    }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+
+    .content h2{
+        font-size: 38px;
+    }
+
+    .content p{
+        font-size: 16px;
+    }
+
+    ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    ul a{
+        font-size: 17px;
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fadeInLeft {
+    animation: fadeInLeft 1s ease-out ;
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+        <a href="index.html" class="logo">Avatar</a>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">clans</a></li> 
+            <li><a href="#"> Abilities</a></li>
+            <li><a href="#">Skins</a></li>
+            <li><a href="#">About</a></li>
+
+        </ul>
+    </header>
+
+
+
+    <section class="demo-text fadeInLeft">
+    <div class="content">
+        <h2>Avatar</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies aliquet, nunc nisl aliquam nisl, eget ultricies nisl nunc eget nisl.</p>
+        <button>Read More</button>
+    </div>
+    </section>
+</div>
+
+</body>
+</html>
